@@ -322,6 +322,8 @@
 		3BD9687C2D8DDD4600899469 /* SlideButton in Frameworks */ = {isa = PBXBuildFile; productRef = 3BD9687B2D8DDD4600899469 /* SlideButton */; };
 		5E12FE112EBC0000000000A2 /* LoopAlgorithm in Frameworks */ = {isa = PBXBuildFile; productRef = 5E12FE112EBC0000000000A1 /* LoopAlgorithm */; };
 		5E12FE112EBC0000000000B2 /* RoundWhiteDiscKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5E12FE112EBC0000000000B1 /* RoundWhiteDiscKit */; };
+		5E12FE112EBC0000000000C2 /* ApexCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5E12FE112EBC0000000000C1 /* ApexCore */; };
+		5E12FE112EBC0000000000C4 /* ApexBluetooth in Frameworks */ = {isa = PBXBuildFile; productRef = 5E12FE112EBC0000000000C3 /* ApexBluetooth */; };
 		3BD9687F2D8DDD8800899469 /* CryptoSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 3BD9687E2D8DDD8800899469 /* CryptoSwift */; };
 		3BE2F1E82E030E2F009E2900 /* MealCobTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BE2F1E72E030E2F009E2900 /* MealCobTests.swift */; };
 		3BE2F1EA2E031951009E2900 /* MealCobBucketingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BE2F1E92E031951009E2900 /* MealCobBucketingTests.swift */; };
@@ -2079,6 +2081,7 @@
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		BDFF7A9E2D25FA970016C40C /* Preview Content */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "Preview Content"; sourceTree = "<group>"; };
 		DDCEBF412CC1B42500DF4C36 /* Views */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Views; sourceTree = "<group>"; };
+		5E12FE112EBC0000000000C5 /* TrioAdapter */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = ApexKit/TrioAdapter; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -2096,6 +2099,8 @@
 				3BD9687C2D8DDD4600899469 /* SlideButton in Frameworks */,
 				5E12FE112EBC0000000000A2 /* LoopAlgorithm in Frameworks */,
 				5E12FE112EBC0000000000B2 /* RoundWhiteDiscKit in Frameworks */,
+				5E12FE112EBC0000000000C2 /* ApexCore in Frameworks */,
+				5E12FE112EBC0000000000C4 /* ApexBluetooth in Frameworks */,
 				3B4BA7782D8DBD690069D5B8 /* MinimedKit.framework in Frameworks */,
 				3B4BA7762D8DBD690069D5B8 /* LibreTransmitterUI.framework in Frameworks */,
 				3E54EF2C2E476DA40006F54D /* MedtrumKit.framework in Frameworks */,
@@ -2894,6 +2899,7 @@
 				3818AA44274C229000843DB3 /* Packages */,
 				388E595925AD948C0019842D /* Products */,
 				192F0FF5276AC36D0085BE4D /* Recovered References */,
+				5E12FE112EBC0000000000C5 /* TrioAdapter */,
 				388E595A25AD948C0019842D /* Trio */,
 				BDFF7AA12D25FAC70016C40C /* Trio Watch App */,
 				BDFF7A9C2D25FA730016C40C /* Trio Watch App Extension */,
@@ -4829,6 +4835,9 @@
 				6B1A8D272B14D91700E76752 /* PBXTargetDependency */,
 				BDFF799E2D25AA890016C40C /* PBXTargetDependency */,
 			);
+			fileSystemSynchronizedGroups = (
+				5E12FE112EBC0000000000C5 /* TrioAdapter */,
+			);
 			name = Trio;
 			packageProductDependencies = (
 				3811DE0F25C9D37700A708ED /* Swinject */,
@@ -4843,6 +4852,8 @@
 				3E28F2AA2EB5337F00FB9EEB /* ConnectIQ */,
 				5E12FE112EBC0000000000A1 /* LoopAlgorithm */,
 				5E12FE112EBC0000000000B1 /* RoundWhiteDiscKit */,
+				5E12FE112EBC0000000000C1 /* ApexCore */,
+				5E12FE112EBC0000000000C3 /* ApexBluetooth */,
 			);
 			productName = Trio;
 			productReference = 388E595825AD948C0019842D /* Trio.app */;
@@ -5022,6 +5033,7 @@
 				3E28F2A92EB5337F00FB9EEB /* XCRemoteSwiftPackageReference "connectiq-companion-app-sdk-ios" */,
 				5E12FE112EBC0000000000A0 /* XCLocalSwiftPackageReference "LoopAlgorithm" */,
 				5E12FE112EBC0000000000B0 /* XCLocalSwiftPackageReference "RoundWhiteDiscKit" */,
+				5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */,
 			);
 			productRefGroup = 388E595925AD948C0019842D /* Products */;
 			projectDirPath = "";
@@ -6836,6 +6848,10 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = RoundWhiteDiscKit;
 		};
+		5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ApexKit;
+		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -6898,6 +6914,16 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 5E12FE112EBC0000000000B0 /* XCLocalSwiftPackageReference "RoundWhiteDiscKit" */;
 			productName = RoundWhiteDiscKit;
+		};
+		5E12FE112EBC0000000000C1 /* ApexCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */;
+			productName = ApexCore;
+		};
+		5E12FE112EBC0000000000C3 /* ApexBluetooth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */;
+			productName = ApexBluetooth;
 		};
 /* End XCSwiftPackageProductDependency section */
 

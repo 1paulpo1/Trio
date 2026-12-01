@@ -38,6 +38,7 @@ enum DeviceCatalog {}
 /// Section grouping for the device picker.
 enum DeviceManufacturer: CaseIterable {
     case abbott
+    case apex
     case dexcom
     case insulet
     case medtronic
@@ -52,6 +53,7 @@ enum DeviceManufacturer: CaseIterable {
     var displayName: String {
         switch self {
         case .abbott: return "Abbott"
+        case .apex: return "Apex"
         case .dexcom: return "Dexcom"
         case .insulet: return "Insulet"
         case .medtronic: return "Medtronic"
@@ -436,6 +438,14 @@ extension DeviceCatalog {
             icon: .managerBundle(asset: "danars"),
             basalCapability: BasalRateCapability(supportedRates: DanaKitPumpManager.onboardingSupportedBasalRates),
             reportsRewindEvents: true
+        ),
+        PumpCatalogEntry(
+            ApexPumpManager.self,
+            manufacturer: .apex,
+            name: "Apex TruCare III",
+            supportedModels: ["TruCare III"],
+            basalCapability: BasalRateCapability(supportedRates: ApexPumpManager.onboardingSupportedBasalRates),
+            reportsRewindEvents: false
         ),
         PumpCatalogEntry(
             MockPumpManager.self,

@@ -1,0 +1,106 @@
+name: Apex unsigned build
+
+# Builds Trio with the Apex pump kit and keeps the app as an unsigned .ipa file.
+# The file is for bench tests only: it is signed afterwards on the tester's own computer.
+
+on:
+  push:
+    branches:
+      - apex
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: unsigned-ipa
+    runs-on: macos-26
+    timeout-minutes: 90
+
+    steps:
+      - name: Select Xcode version
+        run: sudo xcode-select -s /Applications/Xcode_26.2.app/Contents/Developer
+
+      - name: Checkout code
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          submodules: recursive
+
+      - name: Capture submodule state for cache key
+        run: git submodule status --recursive | awk '{print $1, $2}' > .submodule-status
+
+      - name: Restore DerivedData
+        uses: actions/cache/restore@v5
+        with:
+          path: ~/Library/Developer/Xcode/DerivedData
+          key: ${{ runner.os }}-apex-dd-${{ hashFiles('**/Package.resolved') }}-${{ github.sha }}
+          restore-keys: |
+            ${{ runner.os }}-apex-dd-${{ hashFiles('**/Package.resolved') }}-
+            ${{ runner.os }}-apex-dd-
+
+      - name: Cache BuildTools (SwiftFormat)
+        uses: actions/cache@v5
+        with:
+          path: BuildTools/.build
+          key: ${{ runner.os }}-buildtools-${{ hashFiles('BuildTools/Package.swift', 'BuildTools/Package.resolved') }}
+          restore-keys: |
+            ${{ runner.os }}-buildtools-
+
+      - name: Build the app, unsigned
+        run: |
+          set -o pipefail
+          xcodebuild build \
+            -workspace Trio.xcworkspace \
+            -scheme "Trio" \
+            -configuration Release \
+            -destination "generic/platform=iOS" \
+            -skipPackagePluginValidation \
+            -skipMacroValidation \
+            -quiet \
+            COMPILER_INDEX_STORE_ENABLE=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
+            | tee xcodebuild-build.log || _rc=$?
+          exit ${_rc:-0}
+
+      - name: Show the errors
+        if: failure()
+        run: |
+          grep -nE "error:|Undefined symbol|PhaseScriptExecution failed|The following build commands failed|BUILD FAILED" xcodebuild-build.log | tail -n 150 || echo "no matching error lines"
+
+      - name: Pack the .ipa file
+        run: |
+          set -e
+          app=$(find ~/Library/Developer/Xcode/DerivedData -path "*Build/Products/Release-iphoneos/Trio.app" -maxdepth 6 -type d | head -n 1)
+          echo "app: $app"
+          test -n "$app"
+          mkdir -p ipa/Payload
+          cp -R "$app" ipa/Payload/
+          (cd ipa && zip -qry ../Trio-Apex-unsigned.ipa Payload)
+          ls -l Trio-Apex-unsigned.ipa
+          cp Trio/Resources/Trio.entitlements Trio.entitlements
+
+      - name: Keep the .ipa file
+        uses: actions/upload-artifact@v4
+        with:
+          name: Trio-Apex-unsigned
+          path: |
+            Trio-Apex-unsigned.ipa
+            Trio.entitlements
+          retention-days: 30
+
+      - name: Keep the build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcodebuild-build-log
+          path: xcodebuild-build.log
+          retention-days: 7
+
+      - name: Save DerivedData
+        if: always()
+        uses: actions/cache/save@v5
+        with:
+          path: ~/Library/Developer/Xcode/DerivedData
+          key: ${{ runner.os }}-apex-dd-${{ hashFiles('**/Package.resolved') }}-${{ github.sha }}
