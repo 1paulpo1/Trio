@@ -64,7 +64,7 @@
 	branch = trio-next-dev
 [submodule "ApexKit"]
 	path = ApexKit
-	url = https://github.com/russoturisto2026-create/apex-trio-kit.git
+	url = https://github.com/1paulpo1/apex-trio-kit.git
 	branch = main
 [submodule "SibionicsKit"]
 	path = SibionicsKit

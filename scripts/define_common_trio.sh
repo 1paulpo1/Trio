@@ -35,5 +35,5 @@ TRIO_PROJECTS=( \
     JetFoxy:SibionicsKit:main \
     nightscout:SyaiKit:trio-next-dev \
     loopandlearn:TidepoolService:trio-next-dev \
-    russoturisto2026-create:ApexKit:main \
+    1paulpo1:ApexKit:main \
 )
