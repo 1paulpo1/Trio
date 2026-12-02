@@ -66,3 +66,7 @@
 	path = ApexKit
 	url = https://github.com/russoturisto2026-create/apex-trio-kit.git
 	branch = main
+[submodule "SibionicsKit"]
+	path = SibionicsKit
+	url = https://github.com/JetFoxy/SibionicsKit.git
+	branch = main

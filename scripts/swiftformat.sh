@@ -123,5 +123,6 @@ trailingClosures \
 --exclude AccuChekKit \
 --exclude EversenseKit \
 --exclude ApexKit \
+--exclude SibionicsKit \
 --exclude SyaiKit
       

@@ -20,6 +20,7 @@ import UIKit
         "G7CGMManager": "G7CGMManager",
         "AccuChekCgmManager": "AccuChek",
         "EversenseCGMManager": "EversenseKit",
+        "SibionicsCGMManager": "SiBionicsCGMManager",
         "SyaiCGMManager": "SyaiCGMManager"
     ]
 
@@ -247,7 +248,8 @@ import UIKit
             "FreeStyle Libre 3 / 3+ (Beta)",
             "Dexcom G5",
             "xDrip4iOS",
-            "APEX TruCare III (Beta)"
+            "APEX TruCare III (Beta)",
+            "SiBionics (Beta)"
         ])
     }
 }
@@ -325,6 +327,13 @@ import UIKit
         let entry = DeviceCatalog.pumpEntry(id: ApexPumpManager.pluginIdentifier)
         #expect(entry?.manufacturer == .apex)
         #expect(entry?.name == "APEX TruCare III (Beta)")
+        #expect(entry?.name.contains("Beta") == true)
+    }
+
+    @Test("SiBionics stays visibly marked as Beta") func testSibionicsIsBeta() {
+        let entry = DeviceCatalog.cgmEntry(id: "SiBionicsCGMManager")
+        #expect(entry?.manufacturer == .sibionics)
+        #expect(entry?.name == "SiBionics (Beta)")
         #expect(entry?.name.contains("Beta") == true)
     }
 }

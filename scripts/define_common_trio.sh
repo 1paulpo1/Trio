@@ -32,6 +32,7 @@ TRIO_PROJECTS=( \
     loopandlearn:OmnipodKit:next-dev \
     loopandlearn:RileyLinkKit:trio-next-dev \
     loopandlearn:RoundWhiteDiscKit:main \
+    JetFoxy:SibionicsKit:main \
     nightscout:SyaiKit:trio-next-dev \
     loopandlearn:TidepoolService:trio-next-dev \
     russoturisto2026-create:ApexKit:main \

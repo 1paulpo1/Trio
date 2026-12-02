@@ -22,6 +22,8 @@ import MockKit
 import MockKitUI
 import ObjectiveC
 import OmnipodKit
+import SibionicsKit
+import SibionicsKitUI
 import SyaiKit
 import SyaiKitUI
 import UIKit
@@ -47,6 +49,7 @@ enum DeviceManufacturer: CaseIterable {
     case medtrum
     case roche
     case senseonics
+    case sibionics
     case sooil
     case syai
     case otherSources
@@ -63,6 +66,7 @@ enum DeviceManufacturer: CaseIterable {
         case .medtrum: return "Medtrum"
         case .roche: return "Roche"
         case .senseonics: return "Senseonics"
+        case .sibionics: return "SiBionics"
         case .sooil: return "SOOIL"
         case .syai: return "Syai"
         case .otherSources: return String(localized: "Other Sources", comment: "Device picker section for data relays")
@@ -397,6 +401,16 @@ extension DeviceCatalog {
             name: "Eversense",
             supportedModels: ["E3", "E365"],
             icon: .managerBundle(asset: "transmitter")
+        ),
+
+        // Experimental driver. Keep "(Beta)" in the bold first line so it cannot be mistaken for a
+        // clinically validated sensor.
+        CGMCatalogEntry(
+            .managed(SibionicsCGMManager.self, id: SibionicsCGMManager.pluginIdentifier),
+            manufacturer: .sibionics,
+            name: "SiBionics (Beta)",
+            supportedModels: ["GS1", "Hematonix", "GS3", "SiBionics 2"],
+            icon: .none
         ),
 
         CGMCatalogEntry(
