@@ -63,6 +63,8 @@
 		5E12FE0E2EBC0000000000C1 /* LibreLoop.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5E12FE0E2EBC0000000000A1 /* LibreLoop.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		5E12FE0E2EBC0000000000C2 /* LibreLoopUI.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5E12FE0E2EBC0000000000A2 /* LibreLoopUI.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		5E12FE112EBC0000000000B2 /* RoundWhiteDiscKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5E12FE112EBC0000000000B1 /* RoundWhiteDiscKit */; };
+		5E12FE112EBC0000000000C2 /* ApexCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5E12FE112EBC0000000000C1 /* ApexCore */; };
+		5E12FE112EBC0000000000C4 /* ApexBluetooth in Frameworks */ = {isa = PBXBuildFile; productRef = 5E12FE112EBC0000000000C3 /* ApexBluetooth */; };
 		6B1A8D192B14D91600E76752 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6B1A8D182B14D91600E76752 /* WidgetKit.framework */; };
 		6B1A8D1B2B14D91600E76752 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6B1A8D1A2B14D91600E76752 /* SwiftUI.framework */; };
 		6B1A8D282B14D91700E76752 /* LiveActivityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6B1A8D172B14D91600E76752 /* LiveActivityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -407,6 +409,7 @@
 		3E1D6A0A30B38579009336E6 /* Trio */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (3E1D6D4430B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 3E1D6D4530B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 3E1D6D4630B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 3E1D6D4730B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (Resources/json, ); path = Trio; sourceTree = "<group>"; };
 		3E1D6D9530B385F1009336E6 /* Model */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (3E1D6DDE30B385F2009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = Model; sourceTree = "<group>"; };
 		3E1D6DF130B38609009336E6 /* LiveActivity */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (3E1D6E0230B3860A009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = LiveActivity; sourceTree = "<group>"; };
+		5E12FE112EBC0000000000C5 /* TrioAdapter */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = ApexKit/TrioAdapter; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -425,6 +428,8 @@
 				3B4BA77A2D8DBD690069D5B8 /* MinimedKitUI.framework in Frameworks */,
 				3BD9687C2D8DDD4600899469 /* SlideButton in Frameworks */,
 				5E12FE112EBC0000000000B2 /* RoundWhiteDiscKit in Frameworks */,
+				5E12FE112EBC0000000000C2 /* ApexCore in Frameworks */,
+				5E12FE112EBC0000000000C4 /* ApexBluetooth in Frameworks */,
 				3B4BA7782D8DBD690069D5B8 /* MinimedKit.framework in Frameworks */,
 				3B4BA7762D8DBD690069D5B8 /* LibreTransmitterUI.framework in Frameworks */,
 				3E54EF2C2E476DA40006F54D /* MedtrumKit.framework in Frameworks */,
@@ -585,6 +590,7 @@
 				3818AA44274C229000843DB3 /* Packages */,
 				388E595925AD948C0019842D /* Products */,
 				192F0FF5276AC36D0085BE4D /* Recovered References */,
+				5E12FE112EBC0000000000C5 /* TrioAdapter */,
 				3E1D6DF130B38609009336E6 /* LiveActivity */,
 				3E1D6D9530B385F1009336E6 /* Model */,
 				3E1D6A0A30B38579009336E6 /* Trio */,
@@ -636,6 +642,7 @@
 			fileSystemSynchronizedGroups = (
 				3E1D6A0A30B38579009336E6 /* Trio */,
 				3E1D6D9530B385F1009336E6 /* Model */,
+				5E12FE112EBC0000000000C5 /* TrioAdapter */,
 			);
 			name = Trio;
 			packageProductDependencies = (
@@ -646,6 +653,8 @@
 				3B47C60F2DA0A28F00B0E5EF /* FirebaseCrashlytics */,
 				3E28F2AA2EB5337F00FB9EEB /* ConnectIQ */,
 				5E12FE112EBC0000000000B1 /* RoundWhiteDiscKit */,
+				5E12FE112EBC0000000000C1 /* ApexCore */,
+				5E12FE112EBC0000000000C3 /* ApexBluetooth */,
 			);
 			productName = Trio;
 			productReference = 388E595825AD948C0019842D /* Trio.app */;
@@ -830,6 +839,7 @@
 				3B47C60E2DA0A28F00B0E5EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 				3E28F2A92EB5337F00FB9EEB /* XCRemoteSwiftPackageReference "connectiq-companion-app-sdk-ios" */,
 				5E12FE112EBC0000000000B0 /* XCLocalSwiftPackageReference "RoundWhiteDiscKit" */,
+				5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */,
 			);
 			productRefGroup = 388E595925AD948C0019842D /* Products */;
 			projectDirPath = "";
@@ -1665,6 +1675,10 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = RoundWhiteDiscKit;
 		};
+		5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ApexKit;
+		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -1748,6 +1762,16 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 5E12FE112EBC0000000000B0 /* XCLocalSwiftPackageReference "RoundWhiteDiscKit" */;
 			productName = RoundWhiteDiscKit;
+		};
+		5E12FE112EBC0000000000C1 /* ApexCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */;
+			productName = ApexCore;
+		};
+		5E12FE112EBC0000000000C3 /* ApexBluetooth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */;
+			productName = ApexBluetooth;
 		};
 		CEB434FC28B90B7C00B70274 /* SwiftCharts */ = {
 			isa = XCSwiftPackageProductDependency;

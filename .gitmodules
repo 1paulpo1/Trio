@@ -62,3 +62,7 @@
 	path = SyaiKit
 	url = https://github.com/nightscout/SyaiKit
 	branch = trio-next-dev
+[submodule "ApexKit"]
+	path = ApexKit
+	url = https://github.com/russoturisto2026-create/apex-trio-kit.git
+	branch = main

@@ -34,4 +34,5 @@ TRIO_PROJECTS=( \
     loopandlearn:RoundWhiteDiscKit:main \
     nightscout:SyaiKit:trio-next-dev \
     loopandlearn:TidepoolService:trio-next-dev \
+    russoturisto2026-create:ApexKit:main \
 )

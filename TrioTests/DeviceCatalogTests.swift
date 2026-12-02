@@ -40,6 +40,7 @@ import UIKit
             "MinimedPumpManager": "Minimed500",
             "MedtrumPumpManager": "Medtrum",
             "DanaKitPumpManager": "Dana",
+            "ApexPumpManager": "ApexTruCare",
             "MockPumpManager": "MockPumpManager"
         ]
         for entry in DeviceCatalog.pumps {
@@ -245,7 +246,8 @@ import UIKit
             "FreeStyle Libre 1 / 2 / 2+",
             "FreeStyle Libre 3 / 3+ (Beta)",
             "Dexcom G5",
-            "xDrip4iOS"
+            "xDrip4iOS",
+            "APEX TruCare III (Beta)"
         ])
     }
 }
@@ -274,7 +276,8 @@ import UIKit
             "MiniMed": BasalRateCapability(minimum: 0.05, maximum: 35, step: 0.05),
             // Dana delivers in 0.01 steps; Trio previously offered 0.05.
             "Dana": BasalRateCapability(minimum: 0.01, maximum: 3, step: 0.01),
-            "Medtrum Nano": BasalRateCapability(minimum: 0.05, maximum: 30, step: 0.05)
+            "Medtrum Nano": BasalRateCapability(minimum: 0.05, maximum: 30, step: 0.05),
+            "APEX TruCare III (Beta)": BasalRateCapability(minimum: 0.025, maximum: 25, step: 0.025)
         ]
         for (name, capability) in expected {
             let entry = DeviceCatalog.pumps.first { $0.name == name }
@@ -289,7 +292,8 @@ import UIKit
             "Omnipod": OmniPumpManager.onboardingSupportedBasalRates,
             "MiniMed": MinimedPumpManager.onboardingSupportedBasalRates,
             "Dana": DanaKitPumpManager.onboardingSupportedBasalRates,
-            "Medtrum Nano": MedtrumPumpManager.onboardingSupportedBasalRates
+            "Medtrum Nano": MedtrumPumpManager.onboardingSupportedBasalRates,
+            "APEX TruCare III (Beta)": ApexPumpManager.onboardingSupportedBasalRates
         ]
         for (name, grid) in grids {
             #expect(BasalRateCapability.isUniform(grid), "\(name) onboarding grid is not evenly spaced")
@@ -299,6 +303,7 @@ import UIKit
     @Test("An upgrading user's paired pump is preselected") func testUpgradePreselection() {
         #expect(DeviceCatalog.onboardingPump(forPersistedIdentifier: "Minimed500").name == "MiniMed")
         #expect(DeviceCatalog.onboardingPump(forPersistedIdentifier: "Dana").name == "Dana")
+        #expect(DeviceCatalog.onboardingPump(forPersistedIdentifier: "ApexTruCare").name == "APEX TruCare III (Beta)")
         // Legacy identifiers from the retired OmniKit / OmniBLE managers.
         #expect(DeviceCatalog.onboardingPump(forPersistedIdentifier: "Omnipod-DASH").name == "Omnipod")
         // The simulator is catalogued but never offered in onboarding, so it must fall back rather than
@@ -309,10 +314,17 @@ import UIKit
 
     @Test("Only tubed pumps report a rewind") func testRewindReporting() {
         // rewindResetsAutosens is only meaningful for pumps with a reservoir to rewind.
-        let expected = ["Omnipod": false, "MiniMed": true, "Dana": true, "Medtrum Nano": false]
+        let expected = ["Omnipod": false, "MiniMed": true, "Dana": true, "Medtrum Nano": false, "APEX TruCare III (Beta)": false]
         for (name, reports) in expected {
             let entry = DeviceCatalog.pumps.first { $0.name == name }
             #expect(entry?.reportsRewindEvents == reports, "\(name) rewind behaviour changed")
         }
+    }
+
+    @Test("APEX stays visibly marked as Beta") func testApexIsBeta() {
+        let entry = DeviceCatalog.pumpEntry(id: ApexPumpManager.pluginIdentifier)
+        #expect(entry?.manufacturer == .apex)
+        #expect(entry?.name == "APEX TruCare III (Beta)")
+        #expect(entry?.name.contains("Beta") == true)
     }
 }
