@@ -60,8 +60,8 @@
 	branch = trio-next-dev
 [submodule "SyaiKit"]
 	path = SyaiKit
-	url = https://github.com/nightscout/SyaiKit
-	branch = trio-next-dev
+	url = https://github.com/1paulpo1/SyaiKit
+	branch = ru-backend
 [submodule "ApexKit"]
 	path = ApexKit
 	url = https://github.com/1paulpo1/apex-trio-kit.git
