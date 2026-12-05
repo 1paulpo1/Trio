@@ -705,6 +705,8 @@ extension PumpManager {
             return minimed.state.lastReservoirReading.map { Decimal($0.units) }
         case let mock as MockPumpManager:
             return Decimal(mock.state.reservoirUnitsRemaining)
+        case let apex as ApexPumpManager:
+            return apex.currentReservoir
         default:
             return nil
         }
