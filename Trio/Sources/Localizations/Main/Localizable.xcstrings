@@ -1089,30 +1089,6 @@
         }
       }
     },
-    "%@ cannot be activated again until it is edited: %@" : {
-
-    },
-    "%@ cannot be activated. This start will not switch until it is edited." : {
-
-    },
-    "Cannot be activated: %@" : {
-
-    },
-    "Cannot be switched back to after another profile is activated: %@" : {
-
-    },
-    "Profiles Need Attention" : {
-
-    },
-    "Some basal rates of this schedule are above the max basal rate or are not rates your pump supports. Each is shown as the nearest rate that can be saved. Check them before you save." : {
-
-    },
-    "These profiles cannot be activated until they are edited: %@. Open Therapy Profiles to see why." : {
-
-    },
-    "These profiles have basal rates above %@ U/hr and cannot be activated until they are edited: %@." : {
-
-    },
     " " : {
       "localizations" : {
         "bg" : {
@@ -8142,6 +8118,7 @@
       }
     },
     "%@ " : {
+      "extractionState" : "stale",
       "localizations" : {
         "bg" : {
           "stringUnit" : {
@@ -9719,6 +9696,12 @@
         }
       }
     },
+    "%@ cannot be activated again until it is edited: %@" : {
+
+    },
+    "%@ cannot be activated. This start will not switch until it is edited." : {
+
+    },
     "%@ carbs" : {
       "comment" : "Accessibility: treatments face",
       "extractionState" : "stale",
@@ -10115,6 +10098,7 @@
       }
     },
     "%@ g" : {
+      "extractionState" : "stale",
       "localizations" : {
         "bg" : {
           "stringUnit" : {
@@ -64001,6 +63985,9 @@
         }
       }
     },
+    "Bluetooth password" : {
+
+    },
     "Bluetooth Power Off" : {
       "comment" : "Bluetooth Power Off",
       "extractionState" : "manual",
@@ -66377,6 +66364,9 @@
           }
         }
       }
+    },
+    "Bolus Failed" : {
+
     },
     "Bolus In Progress..." : {
       "localizations" : {
@@ -70901,7 +70891,7 @@
       }
     },
     "Cancel" : {
-      "comment" : "Cancel preset name",
+      "comment" : "Apex confirmation alert cancel button",
       "localizations" : {
         "bg" : {
           "stringUnit" : {
@@ -72087,6 +72077,12 @@
           }
         }
       }
+    },
+    "Cannot be activated: %@" : {
+
+    },
+    "Cannot be switched back to after another profile is activated: %@" : {
+
     },
     "Cannot Enable This Setting" : {
       "localizations" : {
@@ -108158,6 +108154,9 @@
     "Deleting a report removes it and its files from the Trio team's server." : {
 
     },
+    "Delivery" : {
+      "comment" : "Apex pump screen section for suspend and resume"
+    },
     "Delivery limits" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -108424,6 +108423,12 @@
           }
         }
       }
+    },
+    "Delivery not changed" : {
+      "comment" : "Apex alert title after a suspend or resume failure"
+    },
+    "Delivery Uncertain" : {
+
     },
     "delta" : {
       "comment" : "Accessibility: glucose delta",
@@ -118351,6 +118356,12 @@
       }
     },
     "Drag a widget to move it. Drag one up from Available Widgets to add it, or drop it back onto the list to remove it." : {
+
+    },
+    "Driver" : {
+
+    },
+    "Driver log" : {
 
     },
     "Drives the outer-ring + tag on the home screen's glucose bobble." : {
@@ -142107,6 +142118,9 @@
         }
       }
     },
+    "Find and connect" : {
+
+    },
     "Fine-tune the ring’s Width and Gap to suit your design preferences." : {
       "localizations" : {
         "bg" : {
@@ -158920,6 +158934,9 @@
         }
       }
     },
+    "Heartbeat period" : {
+
+    },
     "Help" : {
       "comment" : "Help sheet title",
       "localizations" : {
@@ -174677,6 +174694,9 @@
           }
         }
       }
+    },
+    "Insulin type" : {
+
     },
     "Insulin Type" : {
       "localizations" : {
@@ -214087,6 +214107,9 @@
     "No pump is connected, so the basal rates cannot be sent to the pump." : {
 
     },
+    "No pump is paired." : {
+      "comment" : "Apex resume error when there is no pump\nApex suspend error when there is no pump"
+    },
     "No recent determination." : {
       "localizations" : {
         "bg" : {
@@ -223994,6 +224017,7 @@
       }
     },
     "OK" : {
+      "comment" : "Apex delivery error alert dismiss button",
       "localizations" : {
         "bg" : {
           "stringUnit" : {
@@ -242039,6 +242063,9 @@
         }
       }
     },
+    "Profiles Need Attention" : {
+
+    },
     "Programmed on pump" : {
       "comment" : "Accessibility label for bolus programmed on the pump itself"
     },
@@ -243483,6 +243510,9 @@
           }
         }
       }
+    },
+    "Pump Communication Error" : {
+
     },
     "Pump config" : {
       "extractionState" : "manual",
@@ -252674,6 +252704,12 @@
         }
       }
     },
+    "Remove pump" : {
+
+    },
+    "Remove the pump from the app?" : {
+
+    },
     "Remove widget" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -255314,6 +255350,9 @@
         }
       }
     },
+    "Resume Delivery" : {
+      "comment" : "Apex button that starts insulin delivery again\nApex confirmation button that starts insulin delivery"
+    },
     "Resume Insulin Delivery" : {
       "comment" : "Text for suspend resume button when insulin delivery is suspended",
       "extractionState" : "manual",
@@ -255451,6 +255490,9 @@
           }
         }
       }
+    },
+    "Resume insulin delivery?" : {
+      "comment" : "Apex confirmation title before resuming delivery"
     },
     "Resume pump automatically after suspension." : {
       "comment" : "Mini Hint for Unsuspend If No Temp",
@@ -266188,6 +266230,9 @@
     "Sent Reports" : {
 
     },
+    "Serial number" : {
+
+    },
     "Series" : {
       "localizations" : {
         "bg" : {
@@ -267641,6 +267686,9 @@
           }
         }
       }
+    },
+    "Set the pump up for the app" : {
+
     },
     "Set the size of the glucose reading." : {
 
@@ -279260,6 +279308,9 @@
         }
       }
     },
+    "Some basal rates of this schedule are above the max basal rate or are not rates your pump supports. Each is shown as the nearest rate that can be saved. Check them before you save." : {
+
+    },
     "Some files didn't reach the Trio team's server. Please try again." : {
 
     },
@@ -287858,6 +287909,9 @@
         }
       }
     },
+    "Suspend Delivery" : {
+      "comment" : "Apex button that stops all insulin delivery\nApex confirmation button that stops all insulin delivery"
+    },
     "Suspend In Progress" : {
       "localizations" : {
         "bg" : {
@@ -287987,6 +288041,9 @@
           }
         }
       }
+    },
+    "Suspend insulin delivery?" : {
+      "comment" : "Apex confirmation title before stopping delivery"
     },
     "Suspend Zeros IOB" : {
       "localizations" : {
@@ -288379,7 +288436,7 @@
       }
     },
     "Suspended" : {
-      "comment" : "Basal delivery suspended on the pump"
+      "comment" : "Basal delivery suspended on the pump\nPump event title for the Apex pump stopping delivery"
     },
     "Suspending insulin delivery..." : {
       "comment" : "Text for suspend resume button when insulin delivery is suspending",
@@ -288518,6 +288575,9 @@
           }
         }
       }
+    },
+    "Suspending stops all insulin until you resume it. The app does not restart delivery on its own." : {
+      "comment" : "Apex pump screen footer explaining indefinite suspend"
     },
     "Swipe left to edit or delete a temporary target preset. Hold, drag and drop to reorder a preset." : {
       "localizations" : {
@@ -300000,6 +300060,33 @@
     "The pump did not accept the basal rates: %@" : {
 
     },
+    "The pump did not change delivery. Check the pump and try again." : {
+      "comment" : "Apex suspend or resume error for any other failure"
+    },
+    "The pump did not confirm that delivery changed. Check the pump before relying on the app." : {
+      "comment" : "Apex suspend or resume error when the pump does not confirm the new state"
+    },
+    "The pump has an active alarm. Clear it on the pump and try again." : {
+      "comment" : "Apex suspend or resume error when the pump has an alarm"
+    },
+    "The pump is not connected. Move closer and try again." : {
+      "comment" : "Apex suspend or resume error when the pump is out of range"
+    },
+    "The pump refused the command." : {
+      "comment" : "Apex suspend or resume error when the pump refuses"
+    },
+    "The pump tells the driver it is there once a period. A short period keeps the app's data fresh and uses more of the pump's battery." : {
+
+    },
+    "The pump will resume the scheduled basal rate. The loop may then set a temporary basal." : {
+      "comment" : "Apex confirmation message before resuming delivery"
+    },
+    "The pump will stop all insulin delivery until you resume it. The app will not restart it on its own." : {
+      "comment" : "Apex confirmation message before stopping delivery"
+    },
+    "The pump's keypad is locked. Unlock it on the pump and try again." : {
+      "comment" : "Apex suspend or resume error when the pump keypad is locked"
+    },
     "The ratio of how sensitive or resistant to insulin you are in the current loop cycle. Baseline = 1.0, Sensitive < 1.0, Resistant > 1.0" : {
       "localizations" : {
         "bg" : {
@@ -300412,6 +300499,9 @@
           }
         }
       }
+    },
+    "The serial number is printed on the pump: eight digits. A pump with no password is entered as 000000." : {
+
     },
     "The settings in this section typically do not require ANY modifications. Do not alter them without a solid understanding of what you are changing and the full impact it will have on the algorithm." : {
       "localizations" : {
@@ -302271,6 +302361,12 @@
         }
       }
     },
+    "These profiles cannot be activated until they are edited: %@. Open Therapy Profiles to see why." : {
+
+    },
+    "These profiles have basal rates above %@ U/hr and cannot be activated until they are edited: %@." : {
+
+    },
     "These thresholds drive the chart band colors, statistics in-range buckets, Live Activity colors, and Contact Image colors." : {
       "localizations" : {
         "bg" : {
@@ -303971,6 +304067,9 @@
           }
         }
       }
+    },
+    "This driver is for bench tests only. It is not tested for use on a person." : {
+
     },
     "This enables supermicrobolus (SMB) while carbs on board (COB) are positive." : {
       "comment" : "Enable SMB With COB\"",
@@ -309008,6 +309107,9 @@
           }
         }
       }
+    },
+    "This pump's protocol is not supported by the Apex driver." : {
+      "comment" : "Apex suspend or resume error for an unsupported pump"
     },
     "This PumpManager has not been configured with a maximum basal rate because it was added before manual temp basal was a feature. Please go to therapy settings -> delivery limits and set a new maximum basal rate." : {
       "comment" : "Alert format string for missing temp basal configuration.",

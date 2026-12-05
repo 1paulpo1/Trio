@@ -479,6 +479,7 @@ extension DeviceCatalog {
             id: ApexPumpManager.pluginIdentifier,
             manufacturer: .apex,
             name: "APEX TruCare III (Beta)",
+            icon: .managerBundle(asset: "apex-pump"),
             basalCapability: BasalRateCapability(supportedRates: ApexPumpManager.onboardingSupportedBasalRates),
             reportsRewindEvents: false
         ),

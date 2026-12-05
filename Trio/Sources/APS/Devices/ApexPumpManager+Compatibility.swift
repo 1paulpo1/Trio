@@ -17,7 +17,7 @@ extension ApexPumpManager {
     }
 
     func enactBolus(
-        decisionId: UUID?,
+        decisionId _: UUID?,
         units: Double,
         activationType: BolusActivationType,
         completion: @escaping (PumpManagerError?) -> Void
@@ -26,7 +26,7 @@ extension ApexPumpManager {
     }
 
     func enactTempBasal(
-        decisionId: UUID?,
+        decisionId _: UUID?,
         unitsPerHour: Double,
         for duration: TimeInterval,
         completion: @escaping (PumpManagerError?) -> Void
