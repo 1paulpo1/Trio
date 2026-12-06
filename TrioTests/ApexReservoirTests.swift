@@ -1,4 +1,5 @@
 import ApexCore
+@testable import ApexKit
 import Foundation
 import LoopKit
 import Testing

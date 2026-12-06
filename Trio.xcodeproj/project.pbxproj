@@ -12,11 +12,12 @@
 		03B15F4E3077CD6100DFEBE4 /* SyaiKitUI.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 03B15F4C3077CD5400DFEBE4 /* SyaiKitUI.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		03B15F4F3077CD6100DFEBE4 /* SyaiKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 03B15F4A3077CD4B00DFEBE4 /* SyaiKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		1EB5165261AB48C3AB179F12 /* G7SensorKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3B4BA75E2D8DBD690069D5B8 /* G7SensorKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		320D030F724170A637F06D50 /* (null) in Sources */ = {isa = PBXBuildFile; };
+		320D030F724170A637F06D50 /* BuildFile in Sources */ = {isa = PBXBuildFile; };
 		3811DE1025C9D37700A708ED /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = 3811DE0F25C9D37700A708ED /* Swinject */; };
 		38B17B6625DD90E0005CAE3D /* SwiftDate in Frameworks */ = {isa = PBXBuildFile; productRef = 38B17B6525DD90E0005CAE3D /* SwiftDate */; };
 		38E87401274F77E400975559 /* CoreNFC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 38E873FD274F761800975559 /* CoreNFC.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
 		38E87403274F78C000975559 /* libswiftCoreNFC.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 38E87402274F78C000975559 /* libswiftCoreNFC.tbd */; settings = {ATTRIBUTES = (Weak, ); }; };
+		3900D1FB1D26031589F55045 /* ApexBluetooth.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 13DCF469E97C2D8DEBF7F467 /* ApexBluetooth.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		3B47C6102DA0A28F00B0E5EF /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 3B47C60F2DA0A28F00B0E5EF /* FirebaseCrashlytics */; };
 		3B4BA76A2D8DBD690069D5B8 /* CGMBLEKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3B4BA75B2D8DBD690069D5B8 /* CGMBLEKit.framework */; };
 		3B4BA76B2D8DBD690069D5B8 /* CGMBLEKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3B4BA75B2D8DBD690069D5B8 /* CGMBLEKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
@@ -58,21 +59,23 @@
 		3E54EF2D2E476DA40006F54D /* MedtrumKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3E54EF2B2E476DA40006F54D /* MedtrumKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		3E84DA402F48D96000033608 /* EversenseKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3E84DA3F2F48D96000033608 /* EversenseKit.framework */; };
 		3E84DA412F48D96000033608 /* EversenseKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3E84DA3F2F48D96000033608 /* EversenseKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		4A3C7DA31A04D14F83DC2957 /* (null) in Sources */ = {isa = PBXBuildFile; };
+		442C3A8AA437899B4EF6C227 /* ApexBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 13DCF469E97C2D8DEBF7F467 /* ApexBluetooth.framework */; };
+		49F52BA736DD18D4A4BFC621 /* ApexCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DBD46FA96B04EE8F122BD97C /* ApexCore.framework */; };
+		4A3C7DA31A04D14F83DC2957 /* BuildFile in Sources */ = {isa = PBXBuildFile; };
 		4B2E5E56B4A54D5EA8608486 /* LoopKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3818AA4C274C26A300843DB3 /* LoopKit.framework */; };
 		5E12FE0E2EBC0000000000B1 /* LibreLoop.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5E12FE0E2EBC0000000000A1 /* LibreLoop.framework */; };
 		5E12FE0E2EBC0000000000B2 /* LibreLoopUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5E12FE0E2EBC0000000000A2 /* LibreLoopUI.framework */; };
 		5E12FE0E2EBC0000000000C1 /* LibreLoop.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5E12FE0E2EBC0000000000A1 /* LibreLoop.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		5E12FE0E2EBC0000000000C2 /* LibreLoopUI.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 5E12FE0E2EBC0000000000A2 /* LibreLoopUI.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		5E12FE112EBC0000000000B2 /* RoundWhiteDiscKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5E12FE112EBC0000000000B1 /* RoundWhiteDiscKit */; };
-		5E12FE112EBC0000000000C2 /* ApexCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5E12FE112EBC0000000000C1 /* ApexCore */; };
-		5E12FE112EBC0000000000C4 /* ApexBluetooth in Frameworks */ = {isa = PBXBuildFile; productRef = 5E12FE112EBC0000000000C3 /* ApexBluetooth */; };
 		6B1A8D192B14D91600E76752 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6B1A8D182B14D91600E76752 /* WidgetKit.framework */; };
 		6B1A8D1B2B14D91600E76752 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6B1A8D1A2B14D91600E76752 /* SwiftUI.framework */; };
 		6B1A8D282B14D91700E76752 /* LiveActivityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6B1A8D172B14D91600E76752 /* LiveActivityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		6D8C9F25D38C472594698C88 /* G7SensorKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3B4BA75E2D8DBD690069D5B8 /* G7SensorKit.framework */; };
-		6EADD581738D64431902AC0A /* (null) in Sources */ = {isa = PBXBuildFile; };
-		782BE9AEFDD94938A6F3EFE9 /* (null) in Sources */ = {isa = PBXBuildFile; };
+		6EADD581738D64431902AC0A /* BuildFile in Sources */ = {isa = PBXBuildFile; };
+		782BE9AEFDD94938A6F3EFE9 /* BuildFile in Sources */ = {isa = PBXBuildFile; };
+		9176FE7A22B483411B9E7C0C /* ApexCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DBD46FA96B04EE8F122BD97C /* ApexCore.framework */; };
+		9562FA8E36F005D6AB607104 /* ApexKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E2EED2F065953D18E198C72A /* ApexKit.framework */; };
 		A1B2C3D4E5F60718293A4B5E /* SibionicsKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5C /* SibionicsKit.framework */; };
 		A1B2C3D4E5F60718293A4B5F /* SibionicsKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5C /* SibionicsKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		A1B2C3D4E5F60718293A4B60 /* SibionicsKitUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5D /* SibionicsKitUI.framework */; };
@@ -80,11 +83,12 @@
 		A4CEF7BBB9594AD1A935A000 /* LoopKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3818AA4C274C26A300843DB3 /* LoopKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		B6E925132EB3932A0076D719 /* OmnipodKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B6E925122EB3932A0076D719 /* OmnipodKit.framework */; };
 		B6E925142EB3932A0076D719 /* OmnipodKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = B6E925122EB3932A0076D719 /* OmnipodKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		B7C465E9472624D8A2BE2A6A /* (null) in Sources */ = {isa = PBXBuildFile; };
+		B7C465E9472624D8A2BE2A6A /* BuildFile in Sources */ = {isa = PBXBuildFile; };
 		BD8207C42D2B42E60023339D /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6B1A8D182B14D91600E76752 /* WidgetKit.framework */; };
 		BD8207C52D2B42E60023339D /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6B1A8D1A2B14D91600E76752 /* SwiftUI.framework */; };
 		BD8207CE2D2B42E70023339D /* Trio Watch Complication Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BD8207C32D2B42E50023339D /* Trio Watch Complication Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		BDFF799F2D25AA890016C40C /* Trio Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = BDFF797C2D25AA870016C40C /* Trio Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BFB6F2D677AC1922B846CF1D /* ApexKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = E2EED2F065953D18E198C72A /* ApexKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		CE1F6DE72BAF1A180064EB8D /* BuildDetails.plist in Resources */ = {isa = PBXBuildFile; fileRef = CE1F6DE62BAF1A180064EB8D /* BuildDetails.plist */; };
 		CE95BF5B2BA770C300DC3DE3 /* LoopKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3818AA4C274C26A300843DB3 /* LoopKit.framework */; };
 		CE95BF5C2BA770C300DC3DE3 /* LoopKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3818AA4C274C26A300843DB3 /* LoopKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
@@ -98,7 +102,9 @@
 		CE95BF642BA771BE00DC3DE3 /* LoopTestingKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3818AA70274C278200843DB3 /* LoopTestingKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		CEB434FD28B90B7C00B70274 /* SwiftCharts in Frameworks */ = {isa = PBXBuildFile; productRef = CEB434FC28B90B7C00B70274 /* SwiftCharts */; };
 		CEB434FE28B90B8C00B70274 /* SwiftCharts in Embed Frameworks */ = {isa = PBXBuildFile; productRef = CEB434FC28B90B7C00B70274 /* SwiftCharts */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		DCF867BD277962C1364CEE91 /* ApexKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E2EED2F065953D18E198C72A /* ApexKit.framework */; };
 		E0CC2C5C275B9F0F00A7BC71 /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E0CC2C5B275B9DAE00A7BC71 /* HealthKit.framework */; };
+		E3D40433BDD07B10B721AC45 /* ApexCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = DBD46FA96B04EE8F122BD97C /* ApexCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -178,6 +184,9 @@
 				B6E925142EB3932A0076D719 /* OmnipodKit.framework in Embed Frameworks */,
 				3E5308A63002BC970075629E /* AccuChekKit.framework in Embed Frameworks */,
 				CE95BF5E2BA770C300DC3DE3 /* LoopKitUI.framework in Embed Frameworks */,
+				E3D40433BDD07B10B721AC45 /* ApexCore.framework in Embed Frameworks */,
+				3900D1FB1D26031589F55045 /* ApexBluetooth.framework in Embed Frameworks */,
+				BFB6F2D677AC1922B846CF1D /* ApexKit.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -232,6 +241,7 @@
 /* Begin PBXFileReference section */
 		03B15F4A3077CD4B00DFEBE4 /* SyaiKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SyaiKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		03B15F4C3077CD5400DFEBE4 /* SyaiKitUI.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SyaiKitUI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		13DCF469E97C2D8DEBF7F467 /* ApexBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = ApexBluetooth.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3818AA45274C229000843DB3 /* LibreTransmitter */ = {isa = PBXFileReference; lastKnownFileType = folder; name = LibreTransmitter; path = Dependencies/LibreTransmitter; sourceTree = "<group>"; };
 		3818AA49274C267000843DB3 /* CGMBLEKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = CGMBLEKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3818AA4C274C26A300843DB3 /* LoopKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = LoopKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -293,12 +303,14 @@
 		CE95BF4A2BA5CED700DC3DE3 /* LoopKitUI.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = LoopKitUI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		CEC751D529D88262006E9D24 /* MinimedKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = MinimedKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		CEC751D729D88262006E9D24 /* MinimedKitUI.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = MinimedKitUI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBD46FA96B04EE8F122BD97C /* ApexCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = ApexCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		DDA9AC0A2D678DAD00E6F1A9 /* blacklisted-versions.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "blacklisted-versions.json"; sourceTree = "<group>"; };
 		E0CC2C5B275B9DAE00A7BC71 /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		E2EED2F065953D18E198C72A /* ApexKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = ApexKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		3E1D5E0630B38478009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		3E1D5E0630B38478009336E6 /* Exceptions for "TrioTests" folder in "TrioTests" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -306,21 +318,21 @@
 			);
 			target = 38FCF3EC25E9028E0078B0D1 /* TrioTests */;
 		};
-		3E1D5E0E30B3847C009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		3E1D5E0E30B3847C009336E6 /* Exceptions for "Trio Watch Complication" folder in "Trio Watch Complication Extension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
 			target = BD8207C22D2B42E50023339D /* Trio Watch Complication Extension */;
 		};
-		3E1D5E2D30B38482009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		3E1D5E2D30B38482009336E6 /* Exceptions for "Trio Watch App Extension" folder in "Trio Watch App" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
 			target = BDFF797B2D25AA870016C40C /* Trio Watch App */;
 		};
-		3E1D5E2E30B38482009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		3E1D5E2E30B38482009336E6 /* Exceptions for "Trio Watch App Extension" folder in "Trio Watch Complication Extension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				ComplicationState.swift,
@@ -328,7 +340,7 @@
 			);
 			target = BD8207C22D2B42E50023339D /* Trio Watch Complication Extension */;
 		};
-		3E1D5E2F30B38482009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		3E1D5E2F30B38482009336E6 /* Exceptions for "Trio Watch App Extension" folder in "Trio" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				ComplicationState.swift,
@@ -336,14 +348,14 @@
 			);
 			target = 388E595725AD948C0019842D /* Trio */;
 		};
-		3E1D6D4430B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		3E1D6D4430B38579009336E6 /* Exceptions for "Trio" folder in "Trio" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Resources/Info.plist,
 			);
 			target = 388E595725AD948C0019842D /* Trio */;
 		};
-		3E1D6D4530B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		3E1D6D4530B38579009336E6 /* Exceptions for "Trio" folder in "LiveActivityExtension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Sources/Localizations/Main/Localizable.xcstrings,
@@ -353,7 +365,7 @@
 			);
 			target = 6B1A8D162B14D91500E76752 /* LiveActivityExtension */;
 		};
-		3E1D6D4630B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		3E1D6D4630B38579009336E6 /* Exceptions for "Trio" folder in "Trio Watch App" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Sources/APS/Extensions/DecimalExtensions.swift,
@@ -380,7 +392,7 @@
 			);
 			target = BDFF797B2D25AA870016C40C /* Trio Watch App */;
 		};
-		3E1D6D4730B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		3E1D6D4730B38579009336E6 /* Exceptions for "Trio" folder in "Trio Watch Complication Extension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				"Sources/APS/OpenAPSSwift/Extensions/Decimal+rounding.swift",
@@ -391,7 +403,7 @@
 			);
 			target = BD8207C22D2B42E50023339D /* Trio Watch Complication Extension */;
 		};
-		3E1D6DDE30B385F2009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		3E1D6DDE30B385F2009336E6 /* Exceptions for "Model" folder in "Trio" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				"Classes+Properties/ContactTrickEntryStored+CoreDataClass.swift",
@@ -399,7 +411,7 @@
 			);
 			target = 388E595725AD948C0019842D /* Trio */;
 		};
-		3E1D6E0230B3860A009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		3E1D6E0230B3860A009336E6 /* Exceptions for "LiveActivity" folder in "LiveActivityExtension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -409,15 +421,107 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		3E1D5D7530B38477009336E6 /* TrioTests */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (3E1D5E0630B38478009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (OpenAPSSwiftTests/Parity/goldens, ); path = TrioTests; sourceTree = "<group>"; };
-		3E1D5E0A30B3847B009336E6 /* Trio Watch Complication */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (3E1D5E0E30B3847C009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = "Trio Watch Complication"; sourceTree = "<group>"; };
-		3E1D5E1030B3847E009336E6 /* Trio Watch App Tests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "Trio Watch App Tests"; sourceTree = "<group>"; };
-		3E1D5E2C30B38482009336E6 /* Trio Watch App Extension */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (3E1D5E2F30B38482009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 3E1D5E2D30B38482009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 3E1D5E2E30B38482009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = "Trio Watch App Extension"; sourceTree = "<group>"; };
-		3E1D5E4830B38484009336E6 /* Trio Watch App */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "Trio Watch App"; sourceTree = "<group>"; };
-		3E1D6A0A30B38579009336E6 /* Trio */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (3E1D6D4430B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 3E1D6D4530B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 3E1D6D4630B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 3E1D6D4730B38579009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (Resources/json, ); path = Trio; sourceTree = "<group>"; };
-		3E1D6D9530B385F1009336E6 /* Model */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (3E1D6DDE30B385F2009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = Model; sourceTree = "<group>"; };
-		3E1D6DF130B38609009336E6 /* LiveActivity */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (3E1D6E0230B3860A009336E6 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = LiveActivity; sourceTree = "<group>"; };
-		5E12FE112EBC0000000000C5 /* ApexKit/TrioAdapter */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = ApexKit/TrioAdapter; sourceTree = "<group>"; };
+		3E1D5D7530B38477009336E6 /* TrioTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3E1D5E0630B38478009336E6 /* Exceptions for "TrioTests" folder in "TrioTests" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+				OpenAPSSwiftTests/Parity/goldens,
+			);
+			path = TrioTests;
+			sourceTree = "<group>";
+		};
+		3E1D5E0A30B3847B009336E6 /* Trio Watch Complication */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3E1D5E0E30B3847C009336E6 /* Exceptions for "Trio Watch Complication" folder in "Trio Watch Complication Extension" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = "Trio Watch Complication";
+			sourceTree = "<group>";
+		};
+		3E1D5E1030B3847E009336E6 /* Trio Watch App Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = "Trio Watch App Tests";
+			sourceTree = "<group>";
+		};
+		3E1D5E2C30B38482009336E6 /* Trio Watch App Extension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3E1D5E2F30B38482009336E6 /* Exceptions for "Trio Watch App Extension" folder in "Trio" target */,
+				3E1D5E2D30B38482009336E6 /* Exceptions for "Trio Watch App Extension" folder in "Trio Watch App" target */,
+				3E1D5E2E30B38482009336E6 /* Exceptions for "Trio Watch App Extension" folder in "Trio Watch Complication Extension" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = "Trio Watch App Extension";
+			sourceTree = "<group>";
+		};
+		3E1D5E4830B38484009336E6 /* Trio Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = "Trio Watch App";
+			sourceTree = "<group>";
+		};
+		3E1D6A0A30B38579009336E6 /* Trio */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3E1D6D4430B38579009336E6 /* Exceptions for "Trio" folder in "Trio" target */,
+				3E1D6D4530B38579009336E6 /* Exceptions for "Trio" folder in "LiveActivityExtension" target */,
+				3E1D6D4630B38579009336E6 /* Exceptions for "Trio" folder in "Trio Watch App" target */,
+				3E1D6D4730B38579009336E6 /* Exceptions for "Trio" folder in "Trio Watch Complication Extension" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+				Resources/json,
+			);
+			path = Trio;
+			sourceTree = "<group>";
+		};
+		3E1D6D9530B385F1009336E6 /* Model */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3E1D6DDE30B385F2009336E6 /* Exceptions for "Model" folder in "Trio" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		3E1D6DF130B38609009336E6 /* LiveActivity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3E1D6E0230B3860A009336E6 /* Exceptions for "LiveActivity" folder in "LiveActivityExtension" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = LiveActivity;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -438,8 +542,6 @@
 				3B4BA77A2D8DBD690069D5B8 /* MinimedKitUI.framework in Frameworks */,
 				3BD9687C2D8DDD4600899469 /* SlideButton in Frameworks */,
 				5E12FE112EBC0000000000B2 /* RoundWhiteDiscKit in Frameworks */,
-				5E12FE112EBC0000000000C2 /* ApexCore in Frameworks */,
-				5E12FE112EBC0000000000C4 /* ApexBluetooth in Frameworks */,
 				3B4BA7782D8DBD690069D5B8 /* MinimedKit.framework in Frameworks */,
 				3B4BA7762D8DBD690069D5B8 /* LibreTransmitterUI.framework in Frameworks */,
 				3E54EF2C2E476DA40006F54D /* MedtrumKit.framework in Frameworks */,
@@ -468,6 +570,9 @@
 				E0CC2C5C275B9F0F00A7BC71 /* HealthKit.framework in Frameworks */,
 				CE95BF5D2BA770C300DC3DE3 /* LoopKitUI.framework in Frameworks */,
 				3E28F2AB2EB5337F00FB9EEB /* ConnectIQ in Frameworks */,
+				9176FE7A22B483411B9E7C0C /* ApexCore.framework in Frameworks */,
+				442C3A8AA437899B4EF6C227 /* ApexBluetooth.framework in Frameworks */,
+				DCF867BD277962C1364CEE91 /* ApexKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -475,6 +580,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				49F52BA736DD18D4A4BFC621 /* ApexCore.framework in Frameworks */,
+				9562FA8E36F005D6AB607104 /* ApexKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -587,6 +694,9 @@
 				6B1A8D012B14D88B00E76752 /* UniformTypeIdentifiers.framework */,
 				6B1A8D182B14D91600E76752 /* WidgetKit.framework */,
 				6B1A8D1A2B14D91600E76752 /* SwiftUI.framework */,
+				DBD46FA96B04EE8F122BD97C /* ApexCore.framework */,
+				13DCF469E97C2D8DEBF7F467 /* ApexBluetooth.framework */,
+				E2EED2F065953D18E198C72A /* ApexKit.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -602,7 +712,6 @@
 				3818AA44274C229000843DB3 /* Packages */,
 				388E595925AD948C0019842D /* Products */,
 				192F0FF5276AC36D0085BE4D /* Recovered References */,
-				5E12FE112EBC0000000000C5 /* ApexKit/TrioAdapter */,
 				3E1D6DF130B38609009336E6 /* LiveActivity */,
 				3E1D6D9530B385F1009336E6 /* Model */,
 				3E1D6A0A30B38579009336E6 /* Trio */,
@@ -654,7 +763,6 @@
 			fileSystemSynchronizedGroups = (
 				3E1D6A0A30B38579009336E6 /* Trio */,
 				3E1D6D9530B385F1009336E6 /* Model */,
-				5E12FE112EBC0000000000C5 /* ApexKit/TrioAdapter */,
 			);
 			name = Trio;
 			packageProductDependencies = (
@@ -665,8 +773,6 @@
 				3B47C60F2DA0A28F00B0E5EF /* FirebaseCrashlytics */,
 				3E28F2AA2EB5337F00FB9EEB /* ConnectIQ */,
 				5E12FE112EBC0000000000B1 /* RoundWhiteDiscKit */,
-				5E12FE112EBC0000000000C1 /* ApexCore */,
-				5E12FE112EBC0000000000C3 /* ApexBluetooth */,
 			);
 			productName = Trio;
 			productReference = 388E595825AD948C0019842D /* Trio.app */;
@@ -729,8 +835,6 @@
 				3E1D5E0A30B3847B009336E6 /* Trio Watch Complication */,
 			);
 			name = "Trio Watch Complication Extension";
-			packageProductDependencies = (
-			);
 			productName = "Trio Watch WidgetExtension";
 			productReference = BD8207C32D2B42E50023339D /* Trio Watch Complication Extension.appex */;
 			productType = "com.apple.product-type.app-extension";
@@ -754,8 +858,6 @@
 				3E1D5E2C30B38482009336E6 /* Trio Watch App Extension */,
 			);
 			name = "Trio Watch App";
-			packageProductDependencies = (
-			);
 			productName = "TrioWatch Watch App";
 			productReference = BDFF797C2D25AA870016C40C /* Trio Watch App.app */;
 			productType = "com.apple.product-type.application";
@@ -777,8 +879,6 @@
 				3E1D5E1030B3847E009336E6 /* Trio Watch App Tests */,
 			);
 			name = "Trio Watch AppTests";
-			packageProductDependencies = (
-			);
 			productName = "TrioWatch Watch AppTests";
 			productReference = BDFF798B2D25AA890016C40C /* Trio Watch AppTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -851,7 +951,6 @@
 				3B47C60E2DA0A28F00B0E5EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 				3E28F2A92EB5337F00FB9EEB /* XCRemoteSwiftPackageReference "connectiq-companion-app-sdk-ios" */,
 				5E12FE112EBC0000000000B0 /* XCLocalSwiftPackageReference "RoundWhiteDiscKit" */,
-				5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */,
 			);
 			productRefGroup = 388E595925AD948C0019842D /* Products */;
 			projectDirPath = "";
@@ -1001,9 +1100,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6EADD581738D64431902AC0A /* (null) in Sources */,
-				B7C465E9472624D8A2BE2A6A /* (null) in Sources */,
-				320D030F724170A637F06D50 /* (null) in Sources */,
+				6EADD581738D64431902AC0A /* BuildFile in Sources */,
+				B7C465E9472624D8A2BE2A6A /* BuildFile in Sources */,
+				320D030F724170A637F06D50 /* BuildFile in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1011,8 +1110,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				782BE9AEFDD94938A6F3EFE9 /* (null) in Sources */,
-				4A3C7DA31A04D14F83DC2957 /* (null) in Sources */,
+				782BE9AEFDD94938A6F3EFE9 /* BuildFile in Sources */,
+				4A3C7DA31A04D14F83DC2957 /* BuildFile in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1687,10 +1786,6 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = RoundWhiteDiscKit;
 		};
-		5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ApexKit;
-		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -1774,16 +1869,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 5E12FE112EBC0000000000B0 /* XCLocalSwiftPackageReference "RoundWhiteDiscKit" */;
 			productName = RoundWhiteDiscKit;
-		};
-		5E12FE112EBC0000000000C1 /* ApexCore */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */;
-			productName = ApexCore;
-		};
-		5E12FE112EBC0000000000C3 /* ApexBluetooth */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 5E12FE112EBC0000000000C0 /* XCLocalSwiftPackageReference "ApexKit" */;
-			productName = ApexBluetooth;
 		};
 		CEB434FC28B90B7C00B70274 /* SwiftCharts */ = {
 			isa = XCSwiftPackageProductDependency;

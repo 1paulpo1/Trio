@@ -5,6 +5,9 @@
       location = "group:Trio.xcodeproj">
    </FileRef>
    <FileRef
+      location = "group:ApexKit/ApexKit.xcodeproj">
+   </FileRef>
+   <FileRef
       location = "group:MinimedKit/MinimedKit.xcodeproj">
    </FileRef>
    <FileRef

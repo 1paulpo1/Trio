@@ -1,6 +1,7 @@
 // The *UI modules are imported for the CGMManagerUI/PumpManagerUI conformances they declare; without them the
 // manager types in this file are not usable as picker entries.
 import AccuChekKit
+import ApexKit
 import CGMBLEKit
 import CGMBLEKitUI
 import DanaKit
