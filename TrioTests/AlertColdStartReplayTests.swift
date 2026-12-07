@@ -220,4 +220,29 @@ import Testing
         storage.removeAlert(identifier: "userPodExpiration")
         #expect(storage.unacknowledgedAlertsWithinLast24Hours().isEmpty)
     }
+
+    @Test("removeAllAlerts deletes every unacknowledged duplicate for one manager") func removeAllDuplicates() {
+        let (storage, _) = makeStorage()
+        storage.addAlert(entry("pumpAlarm-13", issuedAgo: 120, manager: "ApexTruCare"))
+        storage.addAlert(entry("pumpAlarm-13", issuedAgo: 60, manager: "ApexTruCare"))
+        storage.addAlert(entry("pumpAlarm-13", issuedAgo: 30, manager: "Other"))
+
+        storage.removeAllAlerts(managerIdentifier: "ApexTruCare", alertIdentifier: "pumpAlarm-13")
+
+        #expect(storage.unacknowledgedAlertsWithinLast24Hours().map(\.managerIdentifier) == ["Other"])
+    }
+
+    @Test("removeAllAlerts keeps acknowledged history for that identifier") func removeAllPreservesAcknowledged() {
+        let (storage, defaults) = makeStorage()
+        storage.addAlert(entry("pumpAlarm-13", issuedAgo: 120, manager: "ApexTruCare"))
+        storage.addAlert(entry("pumpAlarm-13", issuedAgo: 60, manager: "ApexTruCare"))
+        storage.acknowledgeAllEntries(managerIdentifier: "ApexTruCare", alertIdentifier: "pumpAlarm-13")
+
+        storage.removeAllAlerts(managerIdentifier: "ApexTruCare", alertIdentifier: "pumpAlarm-13")
+
+        let data = defaults.data(forKey: "openaps.monitor.alertHistory.data")!
+        let persisted = try! JSONCoding.decoder.decode([AlertEntry].self, from: data)
+        #expect(persisted.count == 2)
+        #expect(persisted.allSatisfy { $0.acknowledgedDate != nil })
+    }
 }
