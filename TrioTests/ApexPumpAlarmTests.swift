@@ -34,7 +34,10 @@ import Testing
 
         alerts.pumpAlarm(code: 13)
 
-        let identifier = ApexAlerts.identifier(ApexAlerts.pumpAlarmName(13))
+        let identifier = LoopKit.Alert.Identifier(
+            managerIdentifier: "ApexTruCare",
+            alertIdentifier: "pumpAlarm-13"
+        )
         #expect(issued.count == 1)
         #expect(issued[0].identifier == identifier)
         #expect(issued[0].interruptionLevel.rawValue == "critical")
@@ -51,8 +54,8 @@ import Testing
         var retracted: [LoopKit.Alert.Identifier] = []
     }
 
-    private func makeManager() -> (ApexPumpManager, AlertLog) {
-        let manager = ApexPumpManager(state: ApexManagerState())
+    private func makeManager(state: ApexManagerState = ApexManagerState()) -> (ApexPumpManager, AlertLog) {
+        let manager = ApexPumpManager(state: state)
         manager.settings.update { $0.onboarded = true }
         let log = AlertLog()
         manager.alerts.issue = { log.issued.append($0) }
@@ -92,6 +95,30 @@ import Testing
         manager.driver.pumpState.applyStatus(makeStatus(activeAlarmCodes: [13]), raw: [], readAtMs: 1000)
         manager.driver.pumpState.applyStatus(makeStatus(activeAlarmCodes: [13]), raw: [], readAtMs: 2000)
         #expect(log.issued.map(\.identifier.alertIdentifier) == ["pumpAlarm-13"])
+        #expect(manager.settings.state.activePumpAlarmCodes == [13])
+    }
+
+    @Test("A relaunch keeps an unchanged alarm without reissuing it") func relaunchKeepsActiveAlarm() {
+        var state = ApexManagerState()
+        state.activePumpAlarmCodes = [13]
+        let restored = ApexManagerState(rawState: state.rawState)!
+        #expect(restored.activePumpAlarmCodes == [13])
+        let (manager, log) = makeManager(state: restored)
+        manager.driver.pumpState.applyStatus(makeStatus(activeAlarmCodes: [13]), raw: [], readAtMs: 1000)
+        #expect(log.issued.isEmpty)
+        #expect(log.retracted.isEmpty)
+        #expect(manager.settings.state.activePumpAlarmCodes == [13])
+    }
+
+    @Test("A relaunch retracts an alarm that cleared while stopped") func relaunchRetractsClearedAlarm() {
+        var state = ApexManagerState()
+        state.activePumpAlarmCodes = [13]
+        let restored = ApexManagerState(rawState: state.rawState)!
+        let (manager, log) = makeManager(state: restored)
+        manager.driver.pumpState.applyStatus(makeStatus(activeAlarmCodes: []), raw: [], readAtMs: 1000)
+        #expect(log.issued.isEmpty)
+        #expect(log.retracted.map(\.alertIdentifier) == ["pumpAlarm-13"])
+        #expect(manager.settings.state.activePumpAlarmCodes == [])
     }
 
     @Test("A cleared alarm is retracted") func clearedAlarm() {
@@ -110,10 +137,16 @@ import Testing
         #expect(log.issued.map(\.identifier.alertIdentifier) == ["pumpAlarm-13", "pumpAlarm-13"])
     }
 
-    @Test("Forgetting the pump retracts active alarms") func forgottenPump() {
+    @Test("Forgetting the pump clears onboarding and ignores a later status") func forgottenPump() {
         let (manager, log) = makeManager()
         manager.driver.pumpState.applyStatus(makeStatus(activeAlarmCodes: [5]), raw: [], readAtMs: 1000)
         manager.forgetPump()
+        #expect(!manager.isOnboarded)
+        #expect(manager.settings.state.activePumpAlarmCodes == [])
+        #expect(log.retracted.map(\.alertIdentifier) == ["pumpAlarm-5"])
+
+        manager.driver.pumpState.applyStatus(makeStatus(activeAlarmCodes: [5]), raw: [], readAtMs: 2000)
+        #expect(log.issued.map(\.identifier.alertIdentifier) == ["pumpAlarm-5"])
         #expect(log.retracted.map(\.alertIdentifier) == ["pumpAlarm-5"])
     }
 }
