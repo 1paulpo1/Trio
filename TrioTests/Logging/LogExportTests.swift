@@ -276,6 +276,20 @@ import Testing
         #expect(text.contains("Upload for <account-1> failed"))
     }
 
+    @Test("Apex pump serial, address and passwords are replaced") func apexStateSecretsAreRedacted() {
+        // A PumpManagerState blob as Trio persists it: ["state": "<json>"] with serial + passwords.
+        let state = #"{"serialNumber":"12345678","pumpAddress":"PUMP-UUID","btPassword":"654321","btPasswordAlternate":"111222"}"#
+        let blob = #"{"state":"{\"serialNumber\":\"12345678\",\"pumpAddress\":\"PUMP-UUID\",\"btPassword\":\"654321\",\"btPasswordAlternate\":\"111222\"}"}"#
+        let text = "pump \(blob) bolus 2.350 U for serial 12345678"
+        var stored = SensitiveValues()
+        stored.add(rawState: ["state": state], pluginIdentifier: "ApexTruCare")
+        let redacted = Redactor(exactValues: stored.values).redact(text)
+        #expect(!redacted.contains("12345678"))
+        #expect(!redacted.contains("654321"))
+        #expect(!redacted.contains("111222"))
+        #expect(!redacted.contains("PUMP-UUID"))
+    }
+
     @Test("Determinations in the window become Algorithm lines") func algorithmLines() async throws {
         let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
         defer { try? FileManager.default.removeItem(at: directory) }
