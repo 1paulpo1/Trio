@@ -88,6 +88,12 @@ struct SensitiveValues {
             (["aesKey"], .secret),
             (["accessToken"], .secret),
             (["refreshToken"], .secret)
+        ],
+        "ApexTruCare": [
+            (["state", "serialNumber"], .pumpSerial),
+            (["state", "pumpAddress"], .device),
+            (["state", "btPassword"], .secret),
+            (["state", "btPasswordAlternate"], .secret)
         ]
     ]
 
@@ -211,7 +217,16 @@ struct SensitiveValues {
         guard let key = path.first else { return [] }
         let value = state[key]
         if path.count > 1 {
-            return (value as? [String: Any]).map { strings(at: Array(path.dropFirst()), in: $0) } ?? []
+            if let dict = value as? [String: Any] {
+                return strings(at: Array(path.dropFirst()), in: dict)
+            }
+            // Apex nests its state as a JSON string under "state"; descend into the parsed object
+            if let string = value as? String, let data = string.data(using: .utf8),
+               let dict = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
+            {
+                return strings(at: Array(path.dropFirst()), in: dict)
+            }
+            return []
         }
         switch value {
         case let string as String: return [string]
