@@ -12,6 +12,7 @@ protocol AlertHistoryStorage {
     func acknowledgeAlert(_ issuedAt: Date, _ error: String?)
     func acknowledgeAllEntries(managerIdentifier: String, alertIdentifier: String)
     func removeAlert(identifier: String)
+    func removeAllAlerts(managerIdentifier: String, alertIdentifier: String)
     func unacknowledgedAlertsWithinLast24Hours() -> [AlertEntry]
     func broadcastAlertUpdates()
     func syncDate() -> Date
@@ -172,6 +173,32 @@ final class BaseAlertHistoryStorage: AlertHistoryStorage, Injectable {
             else { return }
 
             all.remove(at: idx)
+
+            let cleaned = pruneAndSort(dedupeByIssuedDate(all))
+            saveAll(cleaned)
+
+            unacknowledgedAlertsPublisher.send(self.unacknowledgedAlertsWithinLast24HoursOnQueue().isNotEmpty)
+            broadcaster.notify(AlertObserver.self, on: processQueue) {
+                $0.AlertDidUpdate(cleaned)
+            }
+        }
+    }
+
+    /// Deletes every unacknowledged entry matching both identifiers and notifies observers.
+    ///
+    /// A cold-start replay and a genuine re-issue can leave several unacknowledged rows for one
+    /// identifier. A producer retraction must clear all of them, or the next replay resurrects the
+    /// alert. Acknowledged rows stay as history.
+    func removeAllAlerts(managerIdentifier: String, alertIdentifier: String) {
+        processQueue.sync {
+            var all = loadAll()
+            let before = all.count
+            all.removeAll {
+                $0.managerIdentifier == managerIdentifier
+                    && $0.alertIdentifier == alertIdentifier
+                    && $0.acknowledgedDate == nil
+            }
+            guard all.count != before else { return }
 
             let cleaned = pruneAndSort(dedupeByIssuedDate(all))
             saveAll(cleaned)

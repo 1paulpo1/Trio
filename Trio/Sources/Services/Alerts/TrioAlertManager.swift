@@ -338,7 +338,10 @@ final class BaseTrioAlertManager: TrioAlertManager, Injectable {
             stopCriticalAudio(for: identifier)
             alarmScheduler?.cancelAlarm(for: identifier)
         }
-        alertHistoryStorage.removeAlert(identifier: identifier.alertIdentifier)
+        alertHistoryStorage.removeAllAlerts(
+            managerIdentifier: identifier.managerIdentifier,
+            alertIdentifier: identifier.alertIdentifier
+        )
     }
 
     /// Cold-start replay. Deliberately skips `recordIssued` (entry already
