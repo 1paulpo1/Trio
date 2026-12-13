@@ -65,3 +65,7 @@
 	path = TandemKit
 	url = https://github.com/jwoglom/TandemKit.git
 	branch = dev
+[submodule "ApexKit"]
+	path = ApexKit
+	url = https://github.com/1paulpo1/apex-trio-kit.git
+	branch = dev
