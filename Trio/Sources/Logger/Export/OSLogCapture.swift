@@ -20,6 +20,7 @@ enum OSLogCapture {
         "Medtrum": ["org.nightscout.MedtrumKit"],
         "EversenseKit": ["org.nightscout.EversenseKit"],
         "AccuChek": ["com.bastiaanv.AccuChekKit"],
+        "ApexTruCare": ["apex.kit"],
         "G6SensorKit": ["org.nightscout.G6SensorKit"],
         "G7CGMManager": ["org.loopkit.G7SensorKit", "org.loopkit.G7SensorKitUI", "org.loopkit.G7SensorPlugin"],
         "LibreTransmitterManagerV3": ["com.loopkit.LibreTransmitter", "com.loopkit.libre"],

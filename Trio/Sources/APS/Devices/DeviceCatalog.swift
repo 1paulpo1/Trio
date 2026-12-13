@@ -1,6 +1,7 @@
 // The *UI modules are imported for the CGMManagerUI/PumpManagerUI conformances they declare; without them the
 // manager types in this file are not usable as picker entries.
 import AccuChekKit
+import ApexKit
 import DanaKit
 import EversenseKit
 import Foundation
@@ -41,6 +42,7 @@ enum DeviceCatalog {}
 /// Section grouping for the device picker.
 enum DeviceManufacturer: CaseIterable {
     case abbott
+    case apex
     case dexcom
     case insulet
     case medtronic
@@ -57,6 +59,7 @@ enum DeviceManufacturer: CaseIterable {
     var displayName: String {
         switch self {
         case .abbott: return "Abbott"
+        case .apex: return "APEX"
         case .dexcom: return "Dexcom"
         case .insulet: return "Insulet"
         case .medtronic: return "Medtronic"
@@ -454,6 +457,17 @@ extension DeviceCatalog {
             icon: .managerBundle(asset: "danars"),
             basalCapability: BasalRateCapability(supportedRates: DanaKitPumpManager.onboardingSupportedBasalRates),
             reportsRewindEvents: true
+        ),
+        // Bench-test driver. Keep the Beta marker in the bold first line so it cannot be mistaken for a
+        // clinically validated pump.
+        PumpCatalogEntry(
+            ApexPumpManager.self,
+            id: ApexPumpManager.pluginIdentifier,
+            manufacturer: .apex,
+            name: "APEX TruCare III (Beta)",
+            icon: .managerBundle(asset: "apex-pump"),
+            basalCapability: BasalRateCapability(supportedRates: ApexPumpManager.onboardingSupportedBasalRates),
+            reportsRewindEvents: false
         ),
         // "(Beta)" stays in the bold first line: it is a maturity warning about a driver that
         // delivers insulin. Mobi is the only model, so it goes in the name rather than a sub-line, which would

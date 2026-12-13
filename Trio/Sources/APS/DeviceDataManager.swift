@@ -1,3 +1,4 @@
+import ApexKit
 import Combine
 import CoreData
 import DanaKit
@@ -706,6 +707,8 @@ extension PumpManager {
             return minimed.state.lastReservoirReading.map { Decimal($0.units) }
         case let tandem as TandemPumpManager:
             return tandem.reservoirLevel.map { Decimal($0.unitVolume) }
+        case let apex as ApexPumpManager:
+            return apex.currentReservoir
         case let mock as MockPumpManager:
             return Decimal(mock.state.reservoirUnitsRemaining)
         default:
